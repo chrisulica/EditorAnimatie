@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EditorAnimatie.Tests/EditorAnimatie.Tests.csproj" />
+  <Project Path="EditorAnimatie/EditorAnimatie.csproj" />
+</Solution>
